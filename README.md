@@ -1,5 +1,6 @@
-![Canopy Planner](https://raw.githubusercontent.com/sabertoothlyon/portfolio/master/images/HB_canopy.jpg)
 # Canopy Planner
+
+![Canopy Planner](https://raw.githubusercontent.com/sabertoothlyon/portfolio/master/images/HB_canopy.jpg)
 
 A planner for a retractable wave canopy.
 
